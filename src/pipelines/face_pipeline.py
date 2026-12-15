@@ -26,6 +26,7 @@ def load_dlib_models():
 
 
 def get_face_embeddings(img_np):
+    print("Applied some ML model to predict attendance")
     detector , sp , facerec = load_dlib_models()
     faces = detector(img_np , 1)
     encodings = []
